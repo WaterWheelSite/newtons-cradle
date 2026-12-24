@@ -1,7 +1,7 @@
 # Progress — Newton's Cradle: The Last Echo
 
 Output root: `C:\Work\Game-dev\newtons-cradle\.docs\gameplan\`
-Repository: `WaterWheelSite/newtons-cradle` (private) · Branch: `main` · Date: 2026-12-24
+Repository: `WaterWheelSite/newtons-cradle` (public) · Branch: `main` · Date: 2026-12-24
 Mode: **one-go** — Checkpoints 1–3 completed in this run without waiting for `"continue"`, as the user explicitly authorized no approvals and requested the complete design + implementing plan in one go.
 Preset: **Standard** (ASM-001; DEC-001).
 

@@ -9,7 +9,7 @@ Source brief: user message "Newton's Cradle — The Last Echo" (FACT-USER, 2026-
 
 - Working title: **Newton's Cradle — The Last Echo**
 - One-line concept: A 2.5D side-view story puzzle in which Nomi, a tiny mechanical creature with a single moving sphere inside him, restores movement to a frozen world by creating deliberate chains of momentum that awaken machines and living creatures.
-- Repository: `WaterWheelSite/newtons-cradle` (private, created 2026-12-24; DEC-011).
+- Repository: `WaterWheelSite/newtons-cradle` (public, created 2026-12-24; DEC-011).
 - Profile version: 1.0 (Gate 1 complete; full Standard design package delivered in the same one-go run).
 - Status: design package complete (Gates 1–3 and 5); prototype and release verification `HOLD` pending real build evidence.
 

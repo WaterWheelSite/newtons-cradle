@@ -6,7 +6,7 @@
 |---|---|
 | Game title | **Newton's Cradle: The Last Echo** |
 | Slug | `newtons-cradle` |
-| Repository | `https://github.com/WaterWheelSite/newtons-cradle` (private, branch `main`) |
+| Repository | `https://github.com/WaterWheelSite/newtons-cradle` (public, branch `main`) |
 | Output root | `C:\Work\Game-dev\newtons-cradle\.docs\gameplan\` |
 | Preset | **Standard** (ASM-001; DEC-001) |
 | Package version | 1.0.0 (Gate 1 + Gate 2 + Gate 3 + Gate 5 complete; Gate 4 and Gate 6 honestly `HOLD`) |
@@ -17,7 +17,7 @@
 | Owning files | Each section file owns its rules and numbers; this document is the complete master snapshot rebuilt at handoff. If this snapshot and an owning file disagree, the owning file wins and the snapshot must be rebuilt. |
 | Status line | **Design complete. Prototype result: `HOLD — awaiting prototype test results`. Release readiness: `HOLD — verification pending`.** |
 
-**Build state:** No Unity project, build, automated test execution, moderated playtest or legal/trademark sign-off exists in this session. Gates 1, 2, 3 and 5 pass at design level; Gates 4 and 6 are recorded with honest `HOLD` evidence status. The package is delivered under `newtons-cradle/.docs/gameplan/` and published to the new private repository `WaterWheelSite/newtons-cradle`.
+**Build state:** No Unity project, build, automated test execution, moderated playtest or legal/trademark sign-off exists in this session. Gates 1, 2, 3 and 5 pass at design level; Gates 4 and 6 are recorded with honest `HOLD` evidence status. The package is delivered under `newtons-cradle/.docs/gameplan/` and published to the new public repository `WaterWheelSite/newtons-cradle`.
 
 ---
 
@@ -323,6 +323,6 @@ Every manifest row is `Written` or `N/A — reason`; no empty placeholder files 
 - [x] `id-registry.md` generated and covers all package entity IDs; `tools/validate_package.py` reports PASS with zero errors; `tools/verify_level_solutions.py` reports ALL 24 canonical solutions valid, BFS minima match, 12 optional Echoes reachable.
 - [x] `GAME-DESIGN.md` is complete current master snapshot; `asset-engine.md` has 485 prompt rows + 2 source-only fonts, coverage PASS, missing 0, prompt check failures 0, zero `TEMP-ASSET` in final pack.
 - [x] No fabricated build, test, playtest, rating, licence or trademark sign-off; required evidence assigned to owners and milestones in `PROGRESS.md` and `release-legal.md`.
-- [x] Repository `WaterWheelSite/newtons-cradle` (private) created and package pushed to `main`; no Claude branding/attribution in repo files or commit messages per user preference.
+- [x] Repository `WaterWheelSite/newtons-cradle` (public) created and package pushed to `main`; no Claude branding/attribution in repo files or commit messages per user preference.
 
 **Handoff:** Design and implementation plan complete. Next owner actions: review/confirm `ASM-001..ASM-024`, bootstrap Unity and pin versions, run the 4-level prototype Gate 4 playtest (`OQ-004`), then resolve remaining OQs by milestone. Prototype and release statuses remain `HOLD` until real evidence exists.
