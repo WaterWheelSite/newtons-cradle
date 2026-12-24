@@ -1,0 +1,85 @@
+{
+  "schema": "cradle-level/1",
+  "id": "LVL-01-05",
+  "chapter": "CHAP-01",
+  "index": 5,
+  "titleKey": "level.LVL-01-05.title",
+  "title": "The Echo Jar",
+  "tier": "Medium",
+  "type": "Standard",
+  "backlashEnabled": true,
+  "winEnabled": true,
+  "estimatedMinutes": 5,
+  "actionBudget": 9,
+  "minSolutionActions": 3,
+  "music": "MUS-003",
+  "storyBefore": [],
+  "storyAfter": [
+    "STB-006"
+  ],
+  "restorationMilestone": "RESTORE-02",
+  "spheres": [
+    {
+      "id": "S1",
+      "mass": 1,
+      "outLeft": null,
+      "outRight": "R1",
+      "strikeDirections": [
+        "R"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "R1",
+      "kind": "resonance",
+      "archetype": "resonator",
+      "acceptDirection": "R",
+      "capacity": 4,
+      "fragileLimit": null,
+      "outTarget": "G1",
+      "outDirection": "R",
+      "minRelease": 1,
+      "threshold": null,
+      "outputs": [],
+      "optional": false,
+      "echoId": null
+    },
+    {
+      "id": "G1",
+      "kind": "gate",
+      "archetype": "workshop_gate",
+      "threshold": 4,
+      "acceptDirection": "R",
+      "fragileLimit": null,
+      "outputs": [],
+      "optional": false,
+      "echoId": null
+    }
+  ],
+  "goals": {
+    "required": [
+      "G1"
+    ],
+    "anyOf": null
+  },
+  "hintSolution": [
+    {
+      "action": "strike",
+      "sphere": "S1",
+      "direction": "R",
+      "power": 2
+    },
+    {
+      "action": "strike",
+      "sphere": "S1",
+      "direction": "R",
+      "power": 2
+    },
+    {
+      "action": "release",
+      "node": "R1"
+    }
+  ],
+  "optionalEchoCount": 0
+}

@@ -1,0 +1,265 @@
+{
+  "schema": "cradle-level/1",
+  "id": "LVL-04-06",
+  "chapter": "CHAP-04",
+  "index": 6,
+  "titleKey": "level.LVL-04-06.title",
+  "title": "The First Cradle",
+  "tier": "Expert",
+  "type": "Story-Boss",
+  "backlashEnabled": true,
+  "winEnabled": true,
+  "estimatedMinutes": 11,
+  "actionBudget": 12,
+  "minSolutionActions": 6,
+  "music": "MUS-010",
+  "storyBefore": [],
+  "storyAfter": [
+    "STB-028"
+  ],
+  "restorationMilestone": "RESTORE-08",
+  "spheres": [
+    {
+      "id": "S1",
+      "mass": 1,
+      "outLeft": null,
+      "outRight": "G1",
+      "strikeDirections": [
+        "R"
+      ]
+    },
+    {
+      "id": "S2",
+      "mass": 2,
+      "outLeft": "S3",
+      "outRight": null,
+      "strikeDirections": [
+        "L"
+      ]
+    },
+    {
+      "id": "S3",
+      "mass": 3,
+      "outLeft": "G2",
+      "outRight": null,
+      "strikeDirections": []
+    },
+    {
+      "id": "S4",
+      "mass": 3,
+      "outLeft": null,
+      "outRight": "S5",
+      "strikeDirections": [
+        "R"
+      ]
+    },
+    {
+      "id": "S5",
+      "mass": 1,
+      "outLeft": null,
+      "outRight": "R2",
+      "strikeDirections": []
+    },
+    {
+      "id": "S6",
+      "mass": 3,
+      "outLeft": "S7",
+      "outRight": null,
+      "strikeDirections": [
+        "L"
+      ]
+    },
+    {
+      "id": "S7",
+      "mass": 2,
+      "outLeft": "G5",
+      "outRight": null,
+      "strikeDirections": []
+    }
+  ],
+  "nodes": [
+    {
+      "id": "G1",
+      "kind": "gate",
+      "archetype": "fragile_gate",
+      "threshold": 2,
+      "acceptDirection": "R",
+      "fragileLimit": 3,
+      "outputs": [
+        {
+          "to": "R1",
+          "direction": "R",
+          "momentum": 4
+        }
+      ],
+      "optional": false,
+      "echoId": null
+    },
+    {
+      "id": "G2",
+      "kind": "gate",
+      "archetype": "fragile_gate",
+      "threshold": 3,
+      "acceptDirection": "L",
+      "fragileLimit": 3,
+      "outputs": [
+        {
+          "to": "R1",
+          "direction": "R",
+          "momentum": 2
+        }
+      ],
+      "optional": false,
+      "echoId": null
+    },
+    {
+      "id": "R1",
+      "kind": "resonance",
+      "archetype": "resonator",
+      "acceptDirection": "R",
+      "capacity": 6,
+      "fragileLimit": null,
+      "outTarget": "L_giant",
+      "outDirection": "R",
+      "minRelease": 1,
+      "threshold": null,
+      "outputs": [],
+      "optional": false,
+      "echoId": null
+    },
+    {
+      "id": "L_giant",
+      "kind": "living",
+      "archetype": "giant",
+      "threshold": 6,
+      "acceptDirection": "R",
+      "fragileLimit": 6,
+      "outputs": [
+        {
+          "to": "G3",
+          "direction": "R",
+          "momentum": 4
+        },
+        {
+          "to": "R2",
+          "direction": "R",
+          "momentum": 3
+        }
+      ],
+      "optional": false,
+      "echoId": null
+    },
+    {
+      "id": "G3",
+      "kind": "gate",
+      "archetype": "fragile_gate",
+      "threshold": 4,
+      "acceptDirection": "R",
+      "fragileLimit": 4,
+      "outputs": [],
+      "optional": false,
+      "echoId": null
+    },
+    {
+      "id": "R2",
+      "kind": "resonance",
+      "archetype": "resonator",
+      "acceptDirection": "R",
+      "capacity": 6,
+      "fragileLimit": null,
+      "outTarget": "L_heart",
+      "outDirection": "R",
+      "minRelease": 1,
+      "threshold": null,
+      "outputs": [],
+      "optional": false,
+      "echoId": null
+    },
+    {
+      "id": "L_heart",
+      "kind": "living",
+      "archetype": "heart",
+      "threshold": 6,
+      "acceptDirection": "R",
+      "fragileLimit": 6,
+      "outputs": [
+        {
+          "to": "G4",
+          "direction": "R",
+          "momentum": 6
+        }
+      ],
+      "optional": false,
+      "echoId": null
+    },
+    {
+      "id": "G4",
+      "kind": "gate",
+      "archetype": "fragile_gate",
+      "threshold": 6,
+      "acceptDirection": "R",
+      "fragileLimit": 6,
+      "outputs": [],
+      "optional": false,
+      "echoId": null
+    },
+    {
+      "id": "G5",
+      "kind": "gate",
+      "archetype": "fragile_gate",
+      "threshold": 6,
+      "acceptDirection": "L",
+      "fragileLimit": 6,
+      "outputs": [],
+      "optional": false,
+      "echoId": null
+    }
+  ],
+  "goals": {
+    "required": [
+      "G1",
+      "G2",
+      "G3",
+      "L_giant",
+      "L_heart",
+      "G4",
+      "G5"
+    ],
+    "anyOf": null
+  },
+  "hintSolution": [
+    {
+      "action": "strike",
+      "sphere": "S1",
+      "direction": "R",
+      "power": 2
+    },
+    {
+      "action": "strike",
+      "sphere": "S2",
+      "direction": "L",
+      "power": 2
+    },
+    {
+      "action": "release",
+      "node": "R1"
+    },
+    {
+      "action": "strike",
+      "sphere": "S4",
+      "direction": "R",
+      "power": 1
+    },
+    {
+      "action": "release",
+      "node": "R2"
+    },
+    {
+      "action": "strike",
+      "sphere": "S6",
+      "direction": "L",
+      "power": 2
+    }
+  ],
+  "optionalEchoCount": 0
+}
